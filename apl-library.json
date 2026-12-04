@@ -1,0 +1,20 @@
+{
+  "name": "erfa",
+  "package": "pyerfa",
+  "version": "1.0.0",
+  "title": "مكتبة erfa — روتينات علم الفلك الأساسية للغة APL",
+  "description": "روتينات علم الفلك الأساسية. كلمات عربية للغة APL تلف حزمة erfa.",
+  "entry": "erfa_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pyerfa"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "erfa"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-erfa"
+}
